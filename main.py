@@ -10,11 +10,7 @@ import time
 load_dotenv()
 
 # Initialize MCP server
-mcp = FastMCP(
-    name="Dune Analytics MCP Server",
-    description="Dune Analytics tools",
-    dependencies=["httpx", "pandas", "python-dotenv"]
-)
+mcp = FastMCP("Dune Analytics MCP Server", dependencies=["httpx", "pandas", "python-dotenv"])
 
 # Configuration
 DUNE_API_KEY = os.getenv("DUNE_API_KEY")
